@@ -24,7 +24,7 @@ class PDF::FDF::Field
   ##############################################################################
   def to_hash
     h = instance_variables.inject({}) do |hash, name|
-      hash[name.sub('@', '')] = instance_variable_get(name)
+      hash[name.to_s.sub('@', '')] = instance_variable_get(name)
       hash
     end
 
