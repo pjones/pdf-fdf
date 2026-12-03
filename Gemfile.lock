@@ -1,0 +1,18 @@
+PATH
+  remote: .
+  specs:
+    pdf-fdf (0.1.0)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+
+PLATFORMS
+  ruby
+  x86_64-linux
+
+DEPENDENCIES
+  pdf-fdf!
+
+BUNDLED WITH
+   2.6.9
